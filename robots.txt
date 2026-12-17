@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mamun-q.github.io/limon-labs/sitemap.xml
